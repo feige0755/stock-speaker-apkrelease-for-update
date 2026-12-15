@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>听牛 HarmonyOS NEXT 安装包</title>
+<style>
+  body { font-family: -apple-system, "HarmonyOS Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+         margin: 0; padding: 20px; background: #f4f1e6; color: #222; line-height: 1.7; }
+  .card { max-width: 720px; margin: 0 auto; background: #fff; border-radius: 12px;
+          padding: 20px; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+  h1 { font-size: 20px; margin: 0 0 6px; }
+  h2 { font-size: 16px; margin: 26px 0 8px; border-left: 4px solid #f11a1a; padding-left: 10px; }
+  .sub { color: #757575; font-size: 13px; }
+  a.btn { display: block; text-align: center; background: #f11a1a; color: #fff;
+          text-decoration: none; padding: 14px; border-radius: 8px; margin: 14px 0; font-size: 16px; }
+  a.link { color: #c62828; word-break: break-all; }
+  code { background: #f2efe4; padding: 2px 5px; border-radius: 4px; font-size: 12px; }
+  ul { padding-left: 20px; }
+  .warn { background: #fff6e5; border-left: 4px solid #e6a700; padding: 10px 12px; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>听牛 · HarmonyOS NEXT 版</h1>
+  <div class="sub">HAP 安装包下载与安装说明</div>
+
+  <h2>1. 直接下载完整安装包（推荐手机端）</h2>
+  <p>点击下方按钮下载已签名的 <code>TingNiuHarmony.hap</code>。下载完成后在「文件管理 / 下载」中点击该文件，按系统提示完成安装。</p>
+  <a class="btn" href="https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiuHarmony.hap">下载完整 HAP</a>
+  <p class="sub">若整包大于 8MB 不会提供直链，请改用下面的分卷方式。</p>
+
+  <h2>2. 应用内在线升级</h2>
+  <p>已安装旧版本时，进入「设置 → 帮助 → 版本更新」。客户端会自动完成：版本清单检查 → 分卷下载 → 合并 → SHA-256 校验。校验通过后会把安装包导出到本机可访问目录并直接打开，由系统文件管理器/安装器接管；若设备不支持导出，会自动回退到本页的整包直链。</p>
+
+  <h2>3. 分卷手动合并（电脑端）</h2>
+  <p>分卷每卷 8MB，按顺序拼接即可，不是压缩包。以 <code>version-harmony.json</code> 里的 <code>parts</code> 为准，通常包括：</p>
+  <ul>
+    <li><a class="link" href="https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiuHarmony.hap.001">TingNiuHarmony.hap.001</a></li>
+    <li><a class="link" href="https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiuHarmony.hap.002">TingNiuHarmony.hap.002</a>（如清单中列出）</li>
+    <li><a class="link" href="https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiuHarmony.hap.003">TingNiuHarmony.hap.003</a>（如清单中列出）</li>
+  </ul>
+  <p>Windows：双击本仓库的 <code>还原hap.bat</code>；Linux/macOS：<code>cat TingNiuHarmony.hap.0?? &gt; TingNiuHarmony.hap</code>。然后对照 <code>TingNiuHarmony.hap.sha256</code> 校验。</p>
+
+  <h2>4. 校验与签名</h2>
+  <p>校验值：<a class="link" href="https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiuHarmony.hap.sha256">SHA-256</a> · <a class="link" href="https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiuHarmony.hap.sha1">SHA-1</a></p>
+  <div class="warn">
+    只有<strong>已签名</strong>的 HAP 才能安装到真机。命令行 <code>assembleHap</code> 产出的 <code>entry-default-unsigned.hap</code> 仅供工程自检。
+    发布脚本已禁止把未签名包写入清单；若本页暂无下载文件，说明当前版本尚未发布签名包。
+  </div>
+
+  <h2>5. 正式分发渠道</h2>
+  <p>HarmonyOS NEXT 消费级设备通常要求通过<strong>华为应用市场</strong>安装正式签名应用；侧载安装是否可用取决于设备与系统策略。若无法直接安装 HAP，请在应用市场搜索「听牛」，或使用 DevEco Studio / hdc 进行开发调试安装。</p>
+</div>
+</body>
+</html>

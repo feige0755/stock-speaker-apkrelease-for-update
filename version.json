@@ -1,0 +1,14 @@
+{
+    "versionCode":  19,
+    "versionName":  "0.1.14",
+    "sha1":  "144932121c3aece3bf3acfc2c551354c709729f5",
+    "sha256":  "7e267e6fa723d837ebd8072c3fe3bf9caf2a91d0c1f1efcde4dfc57fd8c07bb2",
+    "partBytes":  8388608,
+    "parts":  [
+                  "https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiu.apk.001",
+                  "https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiu.apk.002",
+                  "https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiu.apk.003"
+              ],
+    "updateLog":  "0.1.13：修复更新下载完成后点击安装提示“安装包不存在”的问题。",
+    "forceUpdate":  false
+}

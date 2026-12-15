@@ -1,0 +1,3 @@
+# APK 整包不入库（由 还原apk.bat 在本地合并）。
+# HAP 整包是手机端直链下载的安装出口，签名后由 split-harmony-release.ps1 生成并入库。
+/TingNiu.apk
