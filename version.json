@@ -1,8 +1,8 @@
 {
-    "versionCode":  19,
-    "versionName":  "0.1.14",
-    "sha1":  "144932121c3aece3bf3acfc2c551354c709729f5",
-    "sha256":  "7e267e6fa723d837ebd8072c3fe3bf9caf2a91d0c1f1efcde4dfc57fd8c07bb2",
+    "versionCode":  22,
+    "versionName":  "0.1.17",
+    "sha1":  "6a4148d05f4d7ca26a184c309aed6f60ff99d697",
+    "sha256":  "43cb053cba55a0a381bccb27252cd92bf3719b746c2b5f39a205504cf8027830",
     "partBytes":  8388608,
     "parts":  [
                   "https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiu.apk.001",
