@@ -1,8 +1,8 @@
 {
-    "versionCode":  24,
+    "versionCode":  25,
     "versionName":  "0.1.19",
-    "sha1":  "d58260aae88ff09991e78a6fa581219de929c3d1",
-    "sha256":  "5ab026e96ddfc94977d175589827724d1aad9090e0841fe318af2b31dbfcc61f",
+    "sha1":  "52f7b5f88fa9cca0ff740e138be6e8388549acef",
+    "sha256":  "7923e8e422238ac9397ad1172efbc19c6fb68d27e4992e076cd0bbab4f52eb99",
     "partBytes":  8388608,
     "parts":  [
                   "https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiu.apk.001",
@@ -16,9 +16,9 @@
                                   "https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiu.apk.003"
                               ],
                     "gitcode":  [
-                                    "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/fbf2c99a237d62828b8845828030be38f9765004/TingNiu.apk.001",
+                                    "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/fd0654eb4d30011b917288c12bfb46dc137238e6/TingNiu.apk.001",
                                     "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/2ef42ed62e4e666b3bdaf071d1f0d6d19af430f4/TingNiu.apk.002",
-                                    "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/ca93b96a15f1f7784e69cadb451cbf11153171c1/TingNiu.apk.003"
+                                    "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/ad3844768512356fbc20b883fc1115a4924d74bc/TingNiu.apk.003"
                                 ]
                 },
     "updateLog":  "0.1.13：修复更新下载完成后点击安装提示“安装包不存在”的问题。",
