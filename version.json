@@ -9,6 +9,18 @@
                   "https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiu.apk.002",
                   "https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiu.apk.003"
               ],
+    "sources":  {
+                    "gitee":  [
+                                  "https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiu.apk.001",
+                                  "https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiu.apk.002",
+                                  "https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiu.apk.003"
+                              ],
+                    "gitcode":  [
+                                    "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/aa34f35801c5ec6a9baf4e0d68d40e984e62f427/TingNiu.apk.001",
+                                    "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/2ef42ed62e4e666b3bdaf071d1f0d6d19af430f4/TingNiu.apk.002",
+                                    "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/f2563e6fc7bd9eddd7cb514ae8666bbf50719176/TingNiu.apk.003"
+                                ]
+                },
     "updateLog":  "0.1.13：修复更新下载完成后点击安装提示“安装包不存在”的问题。",
     "forceUpdate":  false
 }
