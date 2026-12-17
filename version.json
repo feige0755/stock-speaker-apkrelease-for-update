@@ -1,8 +1,8 @@
 {
-    "versionCode":  26,
-    "versionName":  "0.1.20",
-    "sha1":  "19b8c04900d899db46b2ceb30d5cd960795d3a36",
-    "sha256":  "2e910a2d7ce23720dca9a070316895616632a835e618fe84bf215f6636336c3d",
+    "versionCode":  27,
+    "versionName":  "0.1.21",
+    "sha1":  "981468a26b792a3fc32724f5ca187eff8ef81293",
+    "sha256":  "ce551be1cabe2b2df80e6c6a6a249f22e4a6d02d1655789b97869263d1fc8569",
     "partBytes":  8388608,
     "parts":  [
                   "https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiu.apk.001",
@@ -16,11 +16,11 @@
                                   "https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiu.apk.003"
                               ],
                     "gitcode":  [
-                                    "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/fd0654eb4d30011b917288c12bfb46dc137238e6/TingNiu.apk.001",
-                                    "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/2ef42ed62e4e666b3bdaf071d1f0d6d19af430f4/TingNiu.apk.002",
-                                    "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/c1ed11741541ab2ef6a483eb77302afb0b83f342/TingNiu.apk.003"
+                                    "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/6058020a52dd6eb1feb269faad452cff40b5cb19/TingNiu.apk.001",
+                                    "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/c6a3ad86e1fa5fc3d73fae5e84becb7e41d5fa23/TingNiu.apk.002",
+                                    "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/641100fc271cfcc581e07cb58561fccb9f7849be/TingNiu.apk.003"
                                 ]
                 },
-    "updateLog":  "0.1.13：修复更新下载完成后点击安装提示“安装包不存在”的问题。",
+    "updateLog":  "0.1.21：设置页「持仓组始终播报」新增「价格 / 振幅」选择，可选播报现价、涨跌幅或两者。",
     "forceUpdate":  false
 }
